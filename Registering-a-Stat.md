@@ -28,15 +28,15 @@ As a plugin developer, you can simply integrate your plugin with AxionBridge in 
 Create a Placeholder Expansion using the steps [from their docs](https://wiki.placeholderapi.com/developers/creating-a-placeholderexpansion/). This will work with AxionBridge, no extra work needed!
 
 ## 2. Direct Registration
-If you want to use this method, make sure to add AxionBridge as a dependency in your project. From there, extend the RegisteredStatMethod class and override the methods. An example on how to do this is provided below.
+If you want to use this method, make sure to add AxionBridge as a dependency in your project. From there, extend the RegisteredStatProvider class and override the methods. An example on how to do this is provided below.
 ```java
 package com.example.exampleintegration;
 
 import org.bukkit.OfflinePlayer;
 import org.jetbrains.annotations.NotNull;
-import net.axionspire.axionbridge.RegisteredStatMethod;
+import net.axionspire.axionbridge.RegisteredStatProvider;
 
-public class IsOpStat extends RegisteredStatMethod {
+public class IsOpStat extends RegisteredStatProvider {
 
     @Override
     public String pullStats(OfflinePlayer player) {
@@ -49,4 +49,4 @@ public class IsOpStat extends RegisteredStatMethod {
     }
 }
 ```
-From there, call `APIStatManager.getInstance().registerStatProvider(new IsOpStat());` from your main class's onEnable(), making sure to substitute IsOpStat() for the actual stat name.
+From there, call `APIStatManager.getInstance().registerStatProvider(new IsOpStat());` from your main class's onEnable(), making sure to substitute IsOpStat() for the actual stat provider class.
