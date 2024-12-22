@@ -8,7 +8,6 @@ balance: # Stat ID, pick any unique value.
   check: "online" # Determines what type of players to check, "all" or "offline".
   source: "placeholderapi" # This tells AxionBridge to use a placeholder.
   placeholder: "%essentials_balance%" # What placeholder to pull the stat data from.
-  timer: 300 # How often to check (in seconds).
 ```
 
 ## 2. Direct Stat Registration
@@ -19,7 +18,6 @@ inventory: # Stat ID, pick any unique value.
   check: "online" # For checking inventories, this cannot be set to all.
   source: "registered" # This tells AxionBridge to use the internal registry.
   call: "Base:ExperienceLevels" # This is the registered method's ID, which should be provided by the plugin you want to pull from. "Base:ExperienceLevels" is a built-in method.
-  timer: 300 # How often to check (in seconds).
 ```
 
 # For Developers
