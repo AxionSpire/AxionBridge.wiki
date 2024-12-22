@@ -17,7 +17,7 @@ Once you have verified this, use the following configuration:
 inventory: # Stat ID, pick any unique value.
   check: "online" # For checking inventories, this cannot be set to all.
   source: "registered" # This tells AxionBridge to use the internal registry.
-  call: "Base:Inventory" # This is the registered method's ID, which should be provided by the plugin you want to pull from. "Base:Inventory" is a built-in method.
+  call: "Base:ExperienceLevels" # This is the registered method's ID, which should be provided by the plugin you want to pull from. "Base:ExperienceLevels" is a built-in method.
 
 ```
 
@@ -49,4 +49,4 @@ public class IsOpStat extends RegisteredStatProvider {
     }
 }
 ```
-From there, call `APIStatManager.getInstance().registerStatProvider(new IsOpStat());` from your main class's onEnable(), making sure to substitute IsOpStat() for the actual stat provider class.
+From there, call `APIStatManager.getInstance().registerStatProvider(new IsOpStat());` from your main class's onEnable(), making sure to substitute IsOpStat() for the actual stat provider class. Also, note that the method ID cannot use "Base" before the colon, as that is a reserved namespace for stats built into AxionBridge.
