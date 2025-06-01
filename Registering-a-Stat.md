@@ -5,7 +5,7 @@ Server owners can open the `stats.yml` file in the plugin configuration director
 This method requires that the [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin is installed on your server. If so, add the following configuration:
 ```yaml
 balance: # Stat ID, pick any unique value.
-  check: "online" # Determines what type of players to check, "all" or "offline".
+  check: "online" # Determines what type of players to check, "all" or "online".
   source: "placeholderapi" # This tells AxionBridge to use a placeholder.
   placeholder: "%essentials_balance%" # What placeholder to pull the stat data from.
 ```
